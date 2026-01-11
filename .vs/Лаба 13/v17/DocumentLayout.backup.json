@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\IT projects\\Visual Studio \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\\u041B\u0430\u0431\u044B \u0433\u0440\u0430\u0444\u0444\u0438\u043A\u0430 \u0421\u002B\u002B\\\u041B\u0430\u0431\u0430 13\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{63E7AA9E-009F-40F8-8DCE-E3B1DF1B9ABB}|\u041B\u0430\u0431\u0430 13.vcxproj|C:\\IT projects\\Visual Studio \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\\u041B\u0430\u0431\u044B \u0433\u0440\u0430\u0444\u0444\u0438\u043A\u0430 \u0421\u002B\u002B\\\u041B\u0430\u0431\u0430 13\\\u041B\u0430\u0431\u0430 13.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{63E7AA9E-009F-40F8-8DCE-E3B1DF1B9ABB}|\u041B\u0430\u0431\u0430 13.vcxproj|solutionrelative:\u041B\u0430\u0431\u0430 13.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "\u041B\u0430\u0431\u0430 13.cpp",
+              "DocumentMoniker": "C:\\IT projects\\Visual Studio \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\\u041B\u0430\u0431\u044B \u0433\u0440\u0430\u0444\u0444\u0438\u043A\u0430 \u0421\u002B\u002B\\\u041B\u0430\u0431\u0430 13\\\u041B\u0430\u0431\u0430 13.cpp",
+              "RelativeDocumentMoniker": "\u041B\u0430\u0431\u0430 13.cpp",
+              "ToolTip": "C:\\IT projects\\Visual Studio \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\\u041B\u0430\u0431\u044B \u0433\u0440\u0430\u0444\u0444\u0438\u043A\u0430 \u0421\u002B\u002B\\\u041B\u0430\u0431\u0430 13\\\u041B\u0430\u0431\u0430 13.cpp",
+              "RelativeToolTip": "\u041B\u0430\u0431\u0430 13.cpp",
+              "ViewState": "AgIAAJ0AAAAAAAAAAAAkwKoAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-01-11T18:11:17.196Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
